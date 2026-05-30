@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets (none expected, but block by default)
+.env
+.env.*
+credentials.json
+
+# Downloaded on first run (see ensure_model() in Handsign_Detection.py)
+hand_landmarker.task
